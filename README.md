@@ -18,7 +18,7 @@ Or add it by hand in Morphe Manager: Sources, +, and enter `https://github.com/y
 ## RunCam
 
 For the RunCam app (`com.runcam.runcam`), version 1.0.9. Tested with the **Helmetcam2**. The Scope Cam 2S should work too,
-but nobody has tested it yet.
+but I haven't tested it yet.
 
 | Patch | What it does |
 |---|---|
