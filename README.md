@@ -1,26 +1,20 @@
-<div align="center">
-
-<img src="assets/header.svg" alt="Yair's Morphe Patches: more privacy and less nagging, for the apps I use" width="100%">
-
-<br>
-
-<a href="https://morphe.software/add-source?github=yair-654/yairs-morphe-patches"><img src="assets/add-to-morphe.svg" alt="Add to Morphe" height="56"></a>
-
-**[MySudo](#mysudo)** &nbsp;•&nbsp; **[RunCam](#runcam)** &nbsp;•&nbsp; **[Changelog](CHANGELOG.md)** &nbsp;•&nbsp; **[Report a problem](https://github.com/yair-654/yairs-morphe-patches/issues)**
-
-</div>
+# Yair's Morphe Patches
 
 These are my patches for [Morphe](https://morphe.software), an app that changes other Android apps. Add this source to
 Morphe Manager once, and patches for more apps show up in it when I add them.
+
+<a href="https://morphe.software/add-source?github=yair-654/yairs-morphe-patches">
+  <img src="assets/add-to-morphe.svg" alt="Add to Morphe" height="48">
+</a>
 
 ## Apps
 
 | App | Version | What you get |
 |---|---|---|
-| 💬 **[MySudo](#mysudo)** | 2.19.0 | Private contacts, no marketing tracker, no battery popup, backups to a file |
-| 📷 **[RunCam](#runcam)** | 1.0.9 | No Google, no location, no internet |
+| **[MySudo](#mysudo)** | 2.19.0 | Private contacts, no marketing tracker, no battery popup, backups to a file |
+| **[RunCam](#runcam)** | 1.0.9 | No Google, no location, no internet |
 
-Every patch is on by default. Don't want one? Turn it off in Morphe Manager before you patch. The only one you can't skip
+Every patch is on by default. To skip one, turn it off in Morphe Manager before you patch. The only one you can't skip
 is RunCam's **Remove Google**.
 
 ## Quick start
@@ -44,15 +38,15 @@ For MySudo (`com.anonyome.mysudo`), version 2.19.0 only. It installs next to the
 
 | Patch | What it does |
 |---|---|
-| 💾 **Backup to a file** | Saves your encrypted backup to any file or folder, without Google Drive, and restores it after a reinstall. |
-| 📞 **Disable call statistics** | Twilio, which carries the calls, no longer gets quality and usage statistics from your phone. It still handles the calls themselves. |
-| 🐞 **Disable crash reports** | Google's Crashlytics gets nothing from the app. The switch in Settings stays off. |
-| 🔗 **Disable install tracking** | MySudo no longer records which ad or link you installed or opened the app from. |
-| 📱 **Install next to the original** | Renames the app, so you can keep the original. |
-| 👥 **Keep contacts private** | MySudo no longer sends your contacts' phone numbers and email addresses to its server just because the app opens or you look at a contact. Names still show. [More about this](#your-contacts) |
-| 🧭 **Move account guide** | Shows how to bring your account from the original app, with a button to share the QR code. |
-| 🔋 **Remove battery popup** | The popup that keeps asking to turn off battery optimization never shows. If calls or messages come late, you can still allow background use in Android's settings. |
-| 📣 **Remove marketing tracker** | Turns off Braze, which reports how you use the app and sends marketing messages. |
+| **Backup to a file** | Saves your encrypted backup to any file or folder, without Google Drive, and restores it after a reinstall. |
+| **Disable call statistics** | Twilio, which carries the calls, no longer gets quality and usage statistics from your phone. It still handles the calls themselves. |
+| **Disable crash reports** | Google's Crashlytics gets nothing from the app. The switch in Settings stays off. |
+| **Disable install tracking** | MySudo no longer records which ad or link you installed or opened the app from. |
+| **Install next to the original** | Renames the app, so you can keep the original. |
+| **Keep contacts private** | MySudo no longer sends your contacts' phone numbers and email addresses to its server just because the app opens or you look at a contact. Names still show. |
+| **Move account guide** | Shows how to bring your account from the original app, with a button to share the QR code. |
+| **Remove battery popup** | The popup that keeps asking to turn off battery optimization never shows. If calls or messages come late, you can still allow background use in Android's settings. |
+| **Remove marketing tracker** | Turns off Braze, which reports how you use the app and sends marketing messages. |
 
 ### Setting up MySudo
 
@@ -93,7 +87,8 @@ screen after a reinstall, and enter your recovery password.
 
 </details>
 
-### Your contacts
+<details>
+<summary><b>Your contacts</b></summary>
 
 The original app asks MySudo's server which of your contacts have MySudo too. For that, it sends their phone numbers and
 email addresses:
@@ -112,6 +107,8 @@ call or message can be encrypted.
 - **Private contact matching** in MySudo's settings still works, and uploads your contacts in scrambled form. It's off
   unless you turn it on.
 
+</details>
+
 ### No warranty
 
 These patches are provided as is, without any warranty. Use them at your own risk. I take no responsibility for lost
@@ -127,10 +124,10 @@ but I haven't tested it yet.
 
 | Patch | What it does |
 |---|---|
-| 🌐 **Block online content** | RunCam doesn't connect to the internet. Facebook, Instagram, YouTube, Play Store and email links open in other apps, only after you confirm. "Like us on Facebook" in Profile becomes "Privacy patches", which lists the changes. |
-| 📍 **Connect without location** | Removes the location permission. The camera is recognized by its address instead of the Wi-Fi name. |
-| 🚫 **Remove Google** | Removes the Play Store license check, which runs every time the original app opens, and the built-in Google code. Required: a patched app doesn't open without it. |
-| 🔐 **Remove unused permissions** | Removes access to the phone's camera and to system settings, which the app never uses. |
+| **Block online content** | RunCam doesn't connect to the internet. Facebook, Instagram, YouTube, Play Store and email links open in other apps, only after you confirm. "Like us on Facebook" in Profile becomes "Privacy patches", which lists the changes. |
+| **Connect without location** | Removes the location permission. The camera is recognized by its address instead of the Wi-Fi name. |
+| **Remove Google** | Removes the Play Store license check, which runs every time the original app opens, and the built-in Google code. Required: a patched app doesn't open without it. |
+| **Remove unused permissions** | Removes access to the phone's camera and to system settings, which the app never uses. |
 
 ### Setting up RunCam
 
